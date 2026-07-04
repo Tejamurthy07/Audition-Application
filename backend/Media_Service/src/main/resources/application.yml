@@ -1,0 +1,29 @@
+server:
+  port: 9095
+
+spring:
+  application:
+    name: media-service
+
+cloudinary:
+  cloud-name: ddouxumv9
+  api-key: 289898182155929
+  api-secret: thc9CytT_kLlYQ_V4SHNELv5Akg
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+
+logging:
+  level:
+    org.springframework: INFO
+    in.teja: DEBUG
+
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey123

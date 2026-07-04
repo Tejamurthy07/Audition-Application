@@ -1,0 +1,30 @@
+export const AUDITION_STATUS = [
+  "OPEN",
+  "CLOSED",
+  "CANCELLED",
+];
+
+export const AUDITION_TYPES = [
+  "THEATRICAL_FILM",
+  "WEB_SERIES",
+  "ADVERTISEMENT",
+  "SHORT_FILM",
+  "REALITY_SHOW",
+  "THEATER_PLAY",
+];
+
+export const APPLICATION_STATUS = [
+  "APPLIED",
+  "PENDING",
+  "SHORTLISTED",
+  "APPROVED",
+  "REJECTED",
+];
+
+export const ROLES = {
+  ADMIN: "ADMIN",
+  CASTING_DIRECTOR: "CASTING_DIRECTOR",
+  TALENT: "TALENT",
+};
+
+export const PAGE_SIZE = 10;
